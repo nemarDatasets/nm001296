@@ -1,0 +1,30 @@
+{
+  "onset": {
+    "Description": "Rising edge onset of NI-TRIG optical/motor trigger pulse",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Instantaneous trigger marker duration",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "trial_type": {
+    "Description": "Trigger signal identity documented in upstream README",
+    "Levels": {
+      "video_sync": "NI-TRIG-1 video frame synchronization pulse (all tasks)",
+      "left_leg_active": "NI-TRIG-2 left leg movement block active (task-motor)",
+      "right_leg_active": "NI-TRIG-3 right leg movement block active (task-motor)",
+      "left_arm_active": "NI-TRIG-4 left arm movement block active (task-motor)",
+      "right_arm_active": "NI-TRIG-5 right arm movement block active (task-motor)",
+      "NI-TRIG-2": "Auxiliary NI-TRIG-2 trigger edge recorded during non-motor sessions",
+      "NI-TRIG-3": "Auxiliary NI-TRIG-3 trigger edge recorded during non-motor sessions",
+      "NI-TRIG-4": "Auxiliary NI-TRIG-4 trigger edge recorded during non-motor sessions",
+      "NI-TRIG-5": "Auxiliary NI-TRIG-5 trigger edge recorded during non-motor sessions",
+      "NI-TRIG-6": "Auxiliary NI-TRIG-6 trigger pulse",
+      "NI-TRIG-7": "Auxiliary NI-TRIG-7 trigger pulse",
+      "NI-TRIG-8": "Auxiliary NI-TRIG-8 trigger pulse"
+    },
+    "LongName": "Event category"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "age": {
+    "Description": "Participant age (n/a for sub-004 where source recorded XX)",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant biological sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "group": {
+    "Description": "Experimental group (as in source participants.tsv)"
+  },
+  "handedness": {
+    "Description": "Handedness (as in source participants.tsv)"
+  }
+}
