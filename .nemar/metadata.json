@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "George C. O'Neill": {
+      "orcid": "0000-0002-0035-3768",
+      "affiliations": [
+        {
+          "name": "University College London"
+        }
+      ]
+    },
+    "Gareth R. Barnes": {},
+    "Matthew J. Brookes": {},
+    "Stephanie Mellor": {},
+    "Nicholas A. Alexander": {},
+    "Robert A. Seymour": {},
+    "Tim M. Tierney": {},
+    "Mansoureh Fahimi Hnazaee": {},
+    "Meaghan E. Spedden": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.8161058",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1162/imag_a_00495",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001296",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001296",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Dataset: Combining video telemetry and wearable MEG for naturalistic imaging",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "7.11 GB (27 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Wearable optically pumped magnetometer MEG (OPM-MEG) recordings from five healthy adults performing naturalistic full-body motor tasks, including the hokey-cokey and a motor task. The dataset contains 25 runs (about 2.65 hours) acquired with QuSpin Gen-2 sensors at 2000 Hz, with synchronised video telemetry triggers. Data were converted from the original UCL FIL binary format to BIDS-MEG FIF files.",
+  "methods_description": "OPM-MEG was recorded with QuSpin Gen-2 sensors sampled at 2000 Hz while participants performed full-body motor tasks. Optical trigger inputs (NI-TRIG-1..8) marked video sync and motor condition blocks. The original binary files were converted with MNE (read_raw_fil), anonymized, and written to BIDS as FIF using MNE-BIDS.",
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "OPM-MEG"
+    },
+    {
+      "term": "wearable MEG"
+    },
+    {
+      "term": "naturalistic imaging"
+    },
+    {
+      "term": "video telemetry"
+    },
+    {
+      "term": "motor task"
+    }
+  ],
+  "source_hash": "8fffcc4f3570234a8596c161bb2f06bcf34536e2aa6bc0f5b9dc935673efeddb"
+}
