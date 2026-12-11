@@ -1,2 +1,2 @@
-1.0.0 2026-12-06
+1.0.0 2026-12-11
   - Initial BIDS-MEG FIF conversion (5 participants, 25 raw 2000 Hz QuSpin OPM-MEG runs) from Zenodo record 8161058.
