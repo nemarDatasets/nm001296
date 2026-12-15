@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset: Combining video telemetry and wearable MEG for naturalistic imaging",
-  "description": "Wearable optically pumped magnetometer MEG (OPM-MEG) recordings from five healthy adults performing naturalistic full-body motor tasks, including the hokey-cokey and a motor task. The dataset contains 25 runs totaling about 2.65 hours, recorded with QuSpin Gen-2 sensors at 2000 Hz and synchronized with video telemetry. It was converted from the original UCL FIL binary format to BIDS-MEG FIF.",
-  "methods_description": "OPM-MEG data were recorded with QuSpin Gen-2 sensors sampled at 2000 Hz during naturalistic full-body motor tasks. Optical trigger inputs provided video synchronization and marked task conditions. Original binary recordings were converted to FIF with MNE-Python and MNE-BIDS, and the headers were anonymized.",
+  "description": "Wearable optically pumped magnetometer MEG (OPM-MEG) recordings from five healthy adults performing naturalistic full-body motor tasks, including a hokey-cokey task and a motor task. The dataset comprises 25 runs (about 2.65 hours) recorded with QuSpin Gen-2 sensors at 2000 Hz, converted to BIDS-MEG FIF format from the original UCL FIL binary files. Trigger events for video synchronisation and motor condition blocks are preserved, supporting the combination of video telemetry with wearable MEG for naturalistic imaging.",
+  "methods_description": "OPM-MEG data were recorded with QuSpin Gen-2 sensors sampled at 2000 Hz while participants performed full-body motor tasks. Original binary files were read with mne.io.read_raw_fil, anonymized, and written to BIDS FIF format using MNE-BIDS. Optical trigger inputs were preserved as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
