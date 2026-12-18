@@ -1,38 +1,39 @@
 {
-    "Name": "Dataset: Combining video telemetry and wearable MEG for naturalistic imaging",
-    "BIDSVersion": "1.9.0",
-    "DatasetType": "raw",
-    "Authors": [
-        "George C. O'Neill",
-        "Gareth R. Barnes",
-        "Matthew J. Brookes",
-        "Stephanie Mellor",
-        "Nicholas A. Alexander",
-        "Robert A. Seymour",
-        "Tim M. Tierney",
-        "Mansoureh Fahimi Hnazaee",
-        "Meaghan E. Spedden"
-    ],
-    "GeneratedBy": [
-        {
-            "Name": "MNE-BIDS",
-            "Version": "0.20.0",
-            "CodeURL": "https://mne.tools/mne-bids/"
-        }
-    ],
-    "License": "CC-BY-4.0",
-    "Version": "1.0.0",
-    "EthicsApprovals": [
-        "The project was approved by the University College London research ethics committee."
-    ],
-    "ReferencesAndLinks": [
-        "https://doi.org/10.1162/imag_a_00495"
-    ],
-    "SourceDatasets": [
-        {
-            "URL": "https://zenodo.org/records/8161058",
-            "DOI": "10.5281/zenodo.8161058"
-        }
-    ],
-    "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Name": "Dataset: Combining video telemetry and wearable MEG for naturalistic imaging",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "George C. O'Neill",
+    "Gareth R. Barnes",
+    "Matthew J. Brookes",
+    "Stephanie Mellor",
+    "Nicholas A. Alexander",
+    "Robert A. Seymour",
+    "Tim M. Tierney",
+    "Mansoureh Fahimi Hnazaee",
+    "Meaghan E. Spedden"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The project was approved by the University College London research ethics committee."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1162/imag_a_00495"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/8161058",
+      "DOI": "10.5281/zenodo.8161058"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001296"
 }
