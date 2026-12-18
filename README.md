@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001296-blue)](https://doi.org/10.82901/nemar.nm001296)
+
 # Dataset: Combining video telemetry and wearable MEG for naturalistic imaging
 
 ## Overview
